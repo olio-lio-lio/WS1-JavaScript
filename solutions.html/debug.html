@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h1>Debugging Challenge</h1>
+
+  <script>
+    let i = 5;  
+    let j = 10;
+    let k = 25;
+    let l = "Joe"; // Corrected missing quotation marks. Variable is also unused.
+
+    const arr = [3, 5, 7];
+
+    if (i < j) {
+      console.log(i);   // Is supposed to show value of variable, "" removed
+    } else if (j > k) {
+      console.log(k); // Is supposed to show value of variable, "" removed
+    } else {
+      console.log(j); // Is supposed to show value of variable, "" removed
+    }
+
+    for (let i = 0; i < 3; ++i) { // = was removed. Loop was too long.
+      console.log(arr[i]);
+    }
+  </script>
+</body>
+</html>
+
